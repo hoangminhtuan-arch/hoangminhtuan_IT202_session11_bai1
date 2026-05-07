@@ -24,7 +24,6 @@ delimiter //
 
 create procedure cancelappointment(in p_appointment_id int)
 begin
-    -- chỉ cho phép hủy lịch đang ở trạng thái pending
     update appointments
     set status = 'cancelled'
     where appointment_id = p_appointment_id
